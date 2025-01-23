@@ -1,0 +1,3 @@
+The thing that most people use during making a decision is their conscious ability, reasoning and previous experiences but forget to implement the highest proportion of intelligence of brain lies behind this Conscious level know as Sub-conscious or 6th sense that directly guides the soul about the situation and could forecast the right answer of anything. To get to know more click the link :[Psychic Perception](https://www.amazon.in/Psychic-Perception-Magic-Extrasensory-Power/dp/8183224873)
+
+![Screenshot 2024-11-19 212254](https://github.com/user-attachments/assets/f63e1e0a-918c-4eb9-8636-6aa669ccb71d)
